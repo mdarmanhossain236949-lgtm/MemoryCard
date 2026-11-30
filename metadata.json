@@ -1,0 +1,8 @@
+{
+  "name": "Our MemoryCard Studio",
+  "description": "পুরনো দিনের অনুভূতি, আজকের ভালোবাসার জন্য। Vintage Love Postcard and Memory Card Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
